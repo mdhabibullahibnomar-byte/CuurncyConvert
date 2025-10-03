@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="container">
+          <h1>Currency Exchange</h1>
+        <p id="am">Enter Amount</p>
+            <input value="0" type="number" id="amount">
+      <div class="exchange">
+        <div class="from">
+            <p id="f">From</p>
+            <div class="fromam">
+            <img src="https://flagsapi.com/BD/flat/64.png"id="flag">
+            <select name="from" id="from_select">
+            </select>
+            </div>
+        </div>
+        <div class="arrow">
+            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+        </div>
+        <div class="to">
+            <p id="t">To</p>
+            <div class="toam">
+                <img src="https://flagsapi.com/AF/flat/64.png" id="flag">
+                            <select name="to" id="to_select">
+            </select>
+            </div>
+        </div>
+      </div>
+      <p id="rate">100tk = 70</p>
+      <button id="get">Get Exchange Rate</button>
+    </div>
+    <script src="script.js"></script>
+    <script src="script1.js"></script>
+</body>
+</html>

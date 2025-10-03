@@ -1,0 +1,119 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(201, 201, 173);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height: 65vh;
+    width: 55vh;
+    background-color: whitesmoke;
+    border-radius: 5%;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 55px;
+}
+h1{
+    margin-top: 51px;
+}
+#am{
+    font-size: 23px;
+    text-align: left;
+    align-self: flex-start;
+    margin-left: 50px;
+    margin-top: 57px;
+}
+#amount{
+    height: 43px;
+    width: 47vmin;
+   border-radius: 9px;
+   background-color: white;
+    border: 1.5px dashed black;
+    margin-top: 9px;
+}
+.exchange{
+    margin-top: 55px;
+    height: 137px;
+    width: 47vmin;
+    display: flex;
+    justify-content: space-evenly;
+}
+#f{
+    font-size: 23px;
+}
+#t{
+    font-size: 23px;
+}
+#flag{
+    height: 45px;
+    width: 45px;
+    border: none;
+}
+#from_select{
+    font-weight: bold;
+    width: 55px;
+    height: 29px;
+    background-color: whitesmoke;
+    border: none;
+      outline: none;
+}
+#to_select{
+    font-weight: bold;
+    width: 55px;
+    height: 29px;
+    background-color: whitesmoke;
+    border: none;
+      outline: none;
+}
+.fromam{
+    height: 45px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+      border-radius: 9px;
+      border: 2px solid navy;
+}
+.toam{
+     height: 45px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+      border-radius: 9px;
+      border: 2px solid navy;
+}
+.arrow{
+    align-self: flex-start;
+    margin-top: 39px;
+    color: red;
+    cursor: pointer;
+}
+#rate{
+    font-size: 23px;
+    color: green;
+    font-weight: bold;
+    align-self: self-start;
+    margin-left: 51px;
+    margin-bottom: 43px;
+}
+button{
+    height: 55px;
+    width: 47vmin;
+    border-radius: 9px;
+    font-size: 23px;
+    font-weight: bold;
+    background-color: purple;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+#button:hover{
+   background-color: rgb(0, 0, 0);
+    color: purple;
+    opacity: 0.9;
+}
