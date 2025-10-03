@@ -48,6 +48,8 @@ const rate = data.data?.mid;
         document.querySelector("#rate").innerText = `Rate not found for ${fromCurr.value} to ${toCurr.value}`;
     }
 });
+document.querySelector("#amount").value = "1";
+    btn.click(); 
 swapBtn.addEventListener("click", () => {
     let temp = fromCurr.value;
     fromCurr.value = toCurr.value;
