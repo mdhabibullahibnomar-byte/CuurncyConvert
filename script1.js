@@ -59,3 +59,9 @@ swapBtn.addEventListener("click", () => {
     updateFlag(toCurr);
     btn.click(); 
 });
+document.addEventListener("keydown", function(e){
+    if(e.key==="Enter"){
+        e.preventDefault();
+        btn.click();
+    }
+})
