@@ -33,6 +33,9 @@ h1{
     height: 43px;
     width: 47vmin;
    border-radius: 9px;
+   font-size: 27px;
+   outline: none;
+   font-weight: bold;
    background-color: white;
     border: 1.5px dashed black;
     margin-top: 9px;
